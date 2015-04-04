@@ -6,6 +6,6 @@ Then
 $ go get github.com/briansorahan/sc
 ```
 
-Also, please take a look at any specific instructions for the platform you're on:
+Platform-specific installation steps:
 
 * [Linux](https://github.com/briansorahan/sc/wiki/Getting-started-on-Linux-with-JACK)
