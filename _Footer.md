@@ -1,1 +1,0 @@
-(C) Brian Sorahan 2015
